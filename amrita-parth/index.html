@@ -252,11 +252,11 @@ nav button:disabled{opacity:.3;cursor:default}
   <p class="dear script">Dear Family &amp; Friends,</p>
   <p class="lead">With the heavenly blessings of God and our beloved ancestors, we request the pleasure of your company at the wedding celebration of</p>
 <p class="name">Amrita Jaiswal</p>
-<p class="lineage"><em>Granddaughter of</em>Late&nbsp;Paras&nbsp;Nath&nbsp;Jaiswal &amp;<br>Late&nbsp;Shanti&nbsp;Devi<em>Daughter of</em>Mr&nbsp;Manoj&nbsp;Jaiswal &amp; Mrs&nbsp;Alpana&nbsp;Jaiswal</p><p class="with">with</p><p class="name">Parth Garg</p>
-<p class="lineage"><em>Grandson of</em>Mr&nbsp;Ram&nbsp;Prakash&nbsp;Garg &amp;<br>Mrs&nbsp;Kiran&nbsp;Bala&nbsp;Garg<em>Son of</em>Mr&nbsp;Sanjeev&nbsp;Garg &amp; Mrs&nbsp;Renu&nbsp;Garg</p></div></section>
+<p class="lineage">Granddaughter of Late&nbsp;Paras&nbsp;Nath&nbsp;Jaiswal &amp; Late&nbsp;Shanti&nbsp;Devi<br>Daughter of Mr&nbsp;Manoj&nbsp;Jaiswal &amp; Mrs&nbsp;Alpana&nbsp;Jaiswal</p><p class="with">with</p><p class="name">Parth Garg</p>
+<p class="lineage">Grandson of Mr&nbsp;Ram&nbsp;Prakash&nbsp;Garg &amp; Mrs&nbsp;Kiran&nbsp;Bala&nbsp;Garg<br>Son of Mr&nbsp;Sanjeev&nbsp;Garg &amp; Mrs&nbsp;Renu&nbsp;Garg</p></div></section>
 
 <section class="page bolly" data-art="bolly"><div class="c">
-  <p class="caps">A Bollywood Cocktail Night</p>
+  <p class="caps">A Red Bollywood Cocktail Night</p>
   <h2 class="script">Godh Bharai,<br>Tilak &amp; Sangeet</h2>
   <div class="rule"></div>
   <p class="when">Thursday, 28 January 2027</p>
@@ -278,7 +278,6 @@ nav button:disabled{opacity:.3;cursor:default}
 <section class="page vows" data-art="vows"><div class="c">
   <p class="caps">A Sacred Union</p>
   <h2 class="script">Wedding</h2>
-  <p class="name">Amrita &amp; Parth</p>
   <div class="rule"></div>
   <p class="when">Friday, 29 January 2027</p>
   <p class="time">8:00 PM onwards</p>
@@ -362,7 +361,7 @@ const ART={
   const im=n=>`<g data-r="${n}"><image href="${C[n].u}" x="${C[n].x}" y="${C[n].y}" width="${C[n].w}" height="${C[n].h}"/></g>`;
   return `<image href="${C.bg}" width="360" height="640" preserveAspectRatio="none"/>`+['bandL','bandR','tailL','tailR','loopL','loopR','knot'].map(im).join('')},
  blank:()=>'',
- family:()=>{let s=`<image href="${COVERBG}" width="360" height="640" preserveAspectRatio="none"/>`;
+ family:()=>{let s=`<image href="${COVERBG}" width="360" height="640" preserveAspectRatio="none"/><g fill="none" stroke="#b8913f"><path d="M24 612V150C24 92 92 82 122 56C142 44 166 42 180 16C194 42 218 44 238 56C268 82 336 92 336 150V612Z" stroke-width="1.6"/><path d="M30 606V152C30 100 96 89 126 63C146 51 168 49 180 27C192 49 214 51 234 63C264 89 330 100 330 152V606Z" stroke-width=".6"/></g>`;
   return s},
  arch:()=>`<path d="M20 622V150C20 90 90 80 120 52C140 40 165 40 180 14C195 40 220 40 240 52C270 80 340 90 340 150V622Z" fill="none" stroke="#c99a4a" stroke-width="1.5"/>`+bouquet(12,628,320)+bouquet(348,628,220),
  corners:corners,
@@ -584,6 +583,7 @@ go(0);
 .fam .lineage{font-size:1.07em;font-weight:700;color:#3f1826;line-height:1.3}
 .fam .with{font-size:1.15em;font-weight:700}
 .fam p{text-shadow:0 0 .4em #fbf5ea,0 0 .2em #fbf5ea}
+.fam .lineage,.fam .lead{text-wrap:balance}
 .bolly .caps,.haldi .caps,.vows .caps{font-size:1em;letter-spacing:.14em}
 .bolly .when,.haldi .when,.vows .when{font-size:1.5em;font-weight:700;white-space:nowrap}
 .bolly .time,.haldi .time,.vows .time{font-size:1.45em;font-weight:700}
@@ -608,9 +608,8 @@ go(0);
 .finale .btn{font-size:1.1em}
 .finale .btn.map{font-size:1.05em}
 .tap,#cover .btn{font-size:1.25em}
-.fam .lineage,.fam .lead{text-wrap:balance}
 .bolly .venue,.haldi .venue,.vows .venue{font-size:1.2em;align-self:stretch;margin:0 -1em}
-.dusk .c{padding-top:5.4em;gap:.18em}
+.dusk .c{padding-top:7.4em;gap:.18em}
 .dusk .count div{width:3.7em;height:3.7em}
 .dusk .rule{margin:0}
 .dusk p:not(.caps){font-size:1.03em;line-height:1.22;padding:.15em .5em}
@@ -626,7 +625,7 @@ html.full .page::after{display:none}
 html.full .bolly .c{padding-top:calc(10.4em * var(--k))}
 html.full .haldi .c{padding-top:calc(10.2em * var(--k))}
 html.full .vows .c{padding-top:calc(9.2em * var(--k))}
-html.full .dusk .c{padding-top:calc(5.4em * var(--k))}
+html.full .dusk .c{padding-top:calc(7.6em * var(--k))}
 html.full .rsvp .c{padding-top:calc(10.5em * var(--k))}
 html.full .rsvp .c:has(.hosts){padding-top:calc(9.2em * var(--k))}
 html.full .ours .c{justify-content:safe center;padding-top:1.6em;padding-bottom:1.6em}
@@ -636,20 +635,11 @@ html.full nav{position:fixed;left:10px;top:calc(10px + env(safe-area-inset-top))
 html.full #num,html.full #next,html.full #prev:disabled{display:none}
 html.full #prev{width:40px;height:40px;background:#4a1d2fcc;border-color:#f3d9a4;color:#fff}
 html.full .mute{top:calc(10px + env(safe-area-inset-top))}
-.fam .c{inset:3.5em .55em 3.5em;padding:.7em .5em;gap:.3em;background:#fffaf2f5;border:2px solid #c79a48;border-radius:1.2em;outline:1px solid #c79a4899;outline-offset:3px;box-shadow:0 .3em 1.2em #6d3a4a33}
-.fam p{text-shadow:none}
-.fam .dear{font-size:2em;line-height:1.1;margin:0}
-.fam .lead{font-size:1.38em;font-style:normal;font-weight:700;line-height:1.22;max-width:none;color:#3f1826}
-.fam .name{font-size:2.6em;line-height:1.1;margin-top:.05em}
-.fam .lineage{font-size:1.3em;font-weight:700;line-height:1.18;color:#2f101c}
-.fam .lineage em{display:block;font-style:italic;font-size:.9em;color:#8c1c3f;margin-top:.15em}
-.fam .with{font-size:1.15em;line-height:1}
-.fam .dear{white-space:nowrap}
 .rsvp h2{white-space:nowrap;font-size:2.35em}
 .rsvp .lead{white-space:nowrap;font-size:1.05em}
-html.full .fam .c{font-size:calc(1em * clamp(1, var(--k) * .87, 1.06))}
 .finale .btn.map{margin-top:.9em;font-size:1.15em}
 html.full .dusk.only .c{padding-top:calc(8em * var(--k))}
 .dusk.only .c{padding-top:7.6em}
+.bolly .caps{white-space:nowrap;letter-spacing:.08em}
 </style>
 </body></html>
