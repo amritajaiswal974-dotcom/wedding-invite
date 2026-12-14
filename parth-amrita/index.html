@@ -256,11 +256,11 @@ nav button:disabled{opacity:.3;cursor:default}
 <p class="lineage">Granddaughter of Late&nbsp;Paras&nbsp;Nath&nbsp;Jaiswal &amp; Late&nbsp;Shanti&nbsp;Devi<br>Daughter of Mr&nbsp;Manoj&nbsp;Jaiswal &amp; Mrs&nbsp;Alpana&nbsp;Jaiswal</p></div></section>
 
 <section class="page bolly" data-art="bolly"><div class="c">
-  <p class="caps">A Red Bollywood Night</p>
-  <h2 class="script">Sangeet &amp;<br>Cocktail Party</h2>
+  <p class="caps">A Bollywood Cocktail Night</p>
+  <h2 class="script">Godh Bharai,<br>Tilak &amp; Sangeet</h2>
   <div class="rule"></div>
   <p class="when">Thursday, 28 January 2027</p>
-  <p class="time">8:00 PM onwards</p>
+  <p class="time">6:00 PM onwards</p>
   <p class="venue" data-v="venue1"></p>
   <div class="dress"><b>✦ Bling It On ✦</b></div>
 </div></section>
@@ -270,7 +270,7 @@ nav button:disabled{opacity:.3;cursor:default}
   <h2 class="script">Haldi</h2>
   <div class="rule"></div>
   <p class="when">Friday, 29 January 2027</p>
-  <p class="time">10:30 AM onwards</p>
+  <p class="time">11:00 AM onwards</p>
   <p class="venue" data-v="venueH"></p>
   <div class="hues"><b>✦ Yellow Hues ✦</b></div>
 </div></section>
@@ -281,7 +281,7 @@ nav button:disabled{opacity:.3;cursor:default}
   <p class="name">Parth &amp; Amrita</p>
   <div class="rule"></div>
   <p class="when">Friday, 29 January 2027</p>
-  <p class="time">8:00 PM onwards</p>
+  <p class="time">Ghudchadi &amp; Wedding<br>6:00 PM onwards</p>
   <p class="venue" data-v="venue2"></p>
   <div class="hues"><b>✦ The Royal Vows ✦</b></div>
 </div></section>
@@ -300,7 +300,7 @@ nav button:disabled{opacity:.3;cursor:default}
   <div class="count"><div><b id="d">0</b>days</div><div><b id="h">0</b>hours</div><div><b id="m">0</b>mins</div></div>
   <div class="rule"></div>
   <p class="caps">The celebrations</p>
-  <p><b>28 Jan</b> · 6 PM · Godh Bharai &amp; Tilak<br><b>28 Jan</b> · 8 PM · Sangeet &amp; Cocktail Party<br><b>29 Jan</b> · 10:30 AM · Haldi<br><b>29 Jan</b> · 5 PM · Ghudchadi<br><b>29 Jan</b> · 8 PM · Wedding</p>
+  <p><b>28 Jan</b> · 6 PM · Godh Bharai, Tilak &amp; Sangeet<br><b>29 Jan</b> · 11 AM · Haldi<br><b>29 Jan</b> · 6 PM · Ghudchadi &amp; Wedding</p>
 </div></section>
 
 
@@ -309,7 +309,7 @@ nav button:disabled{opacity:.3;cursor:default}
   <a class="btn wa" data-msg="Yes! We will be delighted to attend the wedding of Parth and Amrita.">✓ RSVP: We're coming</a>
   <a class="btn line" data-msg="We are sorry we cannot attend the wedding of Parth and Amrita. Sending our love and blessings!">Sorry, can't make it</a>
   <div class="rule"></div>
-  <a class="btn note2" data-to="msg" data-msg="Dear Parth and Amrita, ">💌 Send the couple a message</a><div class="hosts"><h3>RSVP</h3><p>Neelam-Satya Prakash Mittal<br>Rajeev Garg<br>Renu-Sanjeev Garg</p><h3>Eagerly Waiting</h3><p>Yashi-Rachit Gupta<br>Prekshi-Ambuj Chandra<br>Shubhi-Shashank Bansal</p></div>
+  <a class="btn note2" data-to="msg" data-msg="Dear Parth and Amrita, ">💌 Send the couple a message</a><div class="hosts"><h3>RSVP</h3><p>Neelam-Satya Prakash Mittal<br>Renu-Sanjeev Garg<br>Rajeev Garg</p><h3>Eagerly Waiting</h3><p>Yashi-Rachit Gupta<br>Prekshi-Ambuj Chandra<br>Shubhi-Shashank Bansal</p></div>
 </div></section>
 
 <section class="page finale" data-art="finale"><div class="c">
@@ -546,7 +546,7 @@ let x0=null,y0=0;
 book.addEventListener('pointerdown',e=>{x0=e.target.closest('video:not(.clip)')?null:e.clientX;y0=e.clientY});
 addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(e.clientY-y0))dx>0?step1():go(cur-1);x0=null});
 book.addEventListener('dragstart',e=>e.preventDefault());
-function tick(){const t=Math.max(0,new Date('2027-01-29T20:00:00+05:30')-Date.now())/6e4|0;d.textContent=t/1440|0;h.textContent=(t/60|0)%24;m.textContent=t%60}
+function tick(){const t=Math.max(0,new Date('2027-01-29T18:00:00+05:30')-Date.now())/6e4|0;d.textContent=t/1440|0;h.textContent=(t/60|0)%24;m.textContent=t%60}
 const d=document.getElementById('d'),h=document.getElementById('h'),m=document.getElementById('m');
 tick();setInterval(tick,30000);
 // swipe hint from the Ganesh page up to the second last page
