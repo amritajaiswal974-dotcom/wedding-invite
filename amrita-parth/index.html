@@ -262,7 +262,7 @@ nav button:disabled{opacity:.3;cursor:default}
   <p class="when">Thursday, 28 January 2027</p>
   <p class="time">6:00 PM onwards</p>
   <p class="venue" data-v="venue1"></p>
-  <div class="dress"><span class="theme">Theme</span><b>✦ Bling It On ✦</b></div>
+  <div class="dress"><b>✦ Bling It On ✦</b></div>
 </div></section>
 
 <section class="page haldi" data-art="haldi"><div class="c">
@@ -313,7 +313,7 @@ nav button:disabled{opacity:.3;cursor:default}
 </div></section>
 
 <section class="page finale" data-art="finale"><div class="c">
-  <h2 class="script">We await your presence</h2>
+  <h2 class="script">We await<br>your presence</h2>
   <p class="lead">Your blessings are the most precious gift to us.</p>
   <a class="btn map" data-v="venue2" target="_blank" rel="noopener">📍 Open Location in Google Maps</a>
   <button class="btn line" id="again">Read again</button>
@@ -644,13 +644,15 @@ html.full .dusk.only .c{padding-top:calc(8em * var(--k))}
 /* family page: heavier strokes on the small text, same size and layout */
 .fam .lead,.fam .lineage,.fam .with{font-weight:700;color:#2b0b17;-webkit-text-stroke:.028em #2b0b17}
 .dress .theme{display:block;font-size:.95em;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:#fff;text-shadow:0 .06em .2em #000;margin-bottom:.15em}
-.finale h2{font-size:1.8em;white-space:nowrap;line-height:1.05}
-.finale .c{padding-top:2.6em;gap:.25em}
-html.full .finale .c{padding-top:calc(3.6em * var(--k))}
+.finale h2{font-size:2.3em;line-height:1.05}
+.finale .c{padding-top:2.4em;gap:.25em}
+.finale .btn.map{margin-bottom:5em}
+html.full .finale .c{padding-top:calc(3.2em * var(--k))}
 .dusk p:not(.caps){font-size:.98em;line-height:1.18;padding:.1em .6em}
-.dusk .c{padding-top:6.6em;gap:.14em}
-html.full .dusk .c{padding-top:calc(6.8em * var(--k))}
+.dusk .c{padding-top:5.2em;gap:.14em}
+html.full .dusk .c{padding-top:calc(5.2em * var(--k))}
 .dusk.only .c{padding-top:7.4em}
 html.full .dusk.only .c{padding-top:calc(7.6em * var(--k))}
+.rsvp h2{line-height:1.3;padding:.22em .4em .22em;overflow:visible}
 </style>
 </body></html>
