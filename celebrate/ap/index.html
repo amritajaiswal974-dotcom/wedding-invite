@@ -283,7 +283,7 @@ nav button:disabled{opacity:.3;cursor:default}
   <div class="count"><div><b id="d">0</b>days</div><div><b id="h">0</b>hours</div><div><b id="m">0</b>mins</div></div>
   <div class="rule"></div>
   <p class="caps">The celebrations</p>
-  <p><b>29 Jan</b> · 5 PM · Ghudchadi<br><b>29 Jan</b> · 8 PM · Wedding</p>
+  <p><b>29 Jan</b> · 6 PM · Ghudchadi<br><b>29 Jan</b> · 8 PM · Wedding</p>
 </div></section>
 
 
@@ -297,7 +297,7 @@ nav button:disabled{opacity:.3;cursor:default}
 </div></section>
 
 <section class="page finale" data-art="finale"><div class="c">
-  <h2 class="script">We await<br>your presence</h2>
+  <h2 class="script">We await your presence</h2>
   <p class="lead">Your blessings are the most precious gift to us.</p>
   <a class="btn map" data-v="venue2" target="_blank" rel="noopener">📍 Open Location in Google Maps</a>
   <button class="btn line" id="again">Read again</button>
@@ -308,7 +308,7 @@ nav button:disabled{opacity:.3;cursor:default}
 <nav><button id="prev" aria-label="Previous page">‹</button><span id="num"></span><button id="next" aria-label="Next page">›</button></nav>
 
 <script>
-const CFG={"venue1": "The Centrum, Forum Hall\nSushant Golf City, Lucknow", "venueH": "The Centrum, Terrarium Lawn\nSushant Golf City, Lucknow", "venue2": "The Centrum, Laburnum Lawn\nSushant Golf City, Lucknow", "video": "", "ganesh": "", "story": "", "wa": "919839727700", "wamsg": "919565773377"};
+const CFG={"venue1": "The Centrum, Fulcrum Hall\nSushant Golf City, Lucknow", "venueH": "The Centrum, Terrarium Lawn\nSushant Golf City, Lucknow", "venue2": "The Centrum, Laburnum Lawn\nSushant Golf City, Lucknow", "video": "", "ganesh": "", "story": "", "wa": "919839727700", "wamsg": "919565773377"};
 let seed=7;const R=()=>(seed=(seed*16807)%2147483647)/2147483647;
 const f=n=>n.toFixed(1);
 function rose(x,y,r,c='#e58aa0',d='#c4566f'){
@@ -627,5 +627,14 @@ html.full .dusk.only .c{padding-top:calc(8em * var(--k))}
 .bolly .caps{white-space:nowrap;letter-spacing:.08em}
 /* family page: heavier strokes on the small text, same size and layout */
 .fam .lead,.fam .lineage,.fam .with{font-weight:700;color:#2b0b17;-webkit-text-stroke:.028em #2b0b17}
+.dress .theme{display:block;font-size:.95em;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:#fff;text-shadow:0 .06em .2em #000;margin-bottom:.15em}
+.finale h2{font-size:1.8em;white-space:nowrap;line-height:1.05}
+.finale .c{padding-top:2.6em;gap:.25em}
+html.full .finale .c{padding-top:calc(3.6em * var(--k))}
+.dusk p:not(.caps){font-size:.98em;line-height:1.18;padding:.1em .6em}
+.dusk .c{padding-top:6.6em;gap:.14em}
+html.full .dusk .c{padding-top:calc(6.8em * var(--k))}
+.dusk.only .c{padding-top:7.4em}
+html.full .dusk.only .c{padding-top:calc(7.6em * var(--k))}
 </style>
 </body></html>
